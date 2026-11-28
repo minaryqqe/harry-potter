@@ -1,0 +1,47 @@
+[
+    {
+        "img": "hermione.jpg",
+        "Name": "Hermione Granger",
+        "Actor": "Emma Watson",
+        "Gender": "Female",
+        "House": "Gryffindor",
+        "Wand core": "dragon heartstring",
+        "Alive": "yes"
+    },   
+    {
+        "img": "draco.jpg",
+        "Name": "Draco Malfoy",
+        "Actor": "Tom Felton",
+        "Gender": "Male",
+        "House": "Slytherin",
+        "Wand core": "unicorn tail-hair",
+        "Alive": "yes"
+    },
+    {
+        "img": "ron.jpg",
+        "Name": "Ron Weasley",
+        "Actor": "Rupert Alexander Lloyd Grint",
+        "Gender": "Male",
+        "House": "Gryffindor",
+        "Wand core": "unicorn tail-hair",
+        "Alive": "yes"
+    },
+    {
+        "img": "harry.jpg",
+        "Name": "Harry Potter",
+        "Actor": "Daniel Radcliffe",
+        "Gender": "Male",
+        "House": "Gryffindor",
+        "Wand core": "phoenix tail feather",
+        "Alive": "yes"
+    },
+    {
+        "img": "sedrik.jpg",
+        "Name": "Cedric Diggory",
+        "Actor": "Robert Pattison",
+        "Gender": "Male",
+        "House": "Hufflepuff",
+        "Wand core": "unicorn tail-hair",
+        "Alive": "no"
+    }
+]
